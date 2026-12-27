@@ -1,5 +1,5 @@
 const prefix='mb-simple-static-'+self.registration.scope+'-';
-const cacheName=prefix+'93bc1964ff03';
+const cacheName=prefix+'03893ed3bc7f';
 const files=['./','./index.html','./manifest.json','./mb-192.png','./mb-512.png'];
 const href=p=>new URL(p,self.registration.scope).href;
 const paths=new Set(files.map(href));
